@@ -1,0 +1,2 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>{{ $product->name }}</title></head><body>
+<h1>{{ $product->name }}</h1><p>Kode: {{ $product->code }}</p><p>Kategori: {{ $product->category->name }}</p><p>Harga: Rp {{ number_format($product->price, 0, ',', '.') }}</p><p>Stok: {{ $product->stock }} {{ $product->unit }}</p><a href="{{ route('products.index') }}">Kembali</a></body></html>
